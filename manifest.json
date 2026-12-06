@@ -1,0 +1,16 @@
+{
+  "id": "stacc.aichat",
+  "name": "StaccBuzz aichat.fyi",
+  "apiVersion": 1,
+  "description": "Remote-first BTC and free-PoW AI chat, native Solo agent, inline BTC and 402 cards, 156 aichat.fyi actions, and 1-click Hugging Face local Qwencoin graduation.",
+  "updates": {
+    "defaultEnabled": true
+  },
+  "discovery": {
+    "category": "agents",
+    "tags": ["aichat", "bitcoin", "qwencoin", "huggingface", "p4i"]
+  },
+  "host": {
+    "networkOrigins": ["https://aichat.fyi"]
+  }
+}
