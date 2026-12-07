@@ -37,7 +37,7 @@ const HERO_HF_MODELS = Object.freeze([
     ram: "16 to 24 GB RAM",
     quant: "IQ4_NL",
     hfUrl: "https://huggingface.co/staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
-    localCmd: "uvx qwencoin run staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+    localCmd: "uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
     rawLlamaCmd: "llama-server -hf staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF:IQ4_NL --jinja",
   },
   {
@@ -47,7 +47,7 @@ const HERO_HF_MODELS = Object.freeze([
     ram: "36 to 48 GB RAM",
     quant: "UD-Q4_K_XL",
     hfUrl: "https://huggingface.co/staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
-    localCmd: "uvx qwencoin run staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+    localCmd: "uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
     rawLlamaCmd: "llama-server -hf staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin:UD-Q4_K_XL --jinja",
   },
   {
@@ -57,7 +57,7 @@ const HERO_HF_MODELS = Object.freeze([
     ram: "8 to 16 GB RAM",
     quant: "Q4_K_M",
     hfUrl: "https://huggingface.co/staccs/Qwen3-4B-Instruct-2507-Qwencoin",
-    localCmd: "uvx qwencoin run staccs/Qwen3-4B-Instruct-2507-Qwencoin",
+    localCmd: "uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run staccs/Qwen3-4B-Instruct-2507-Qwencoin",
     rawLlamaCmd: "llama-server -hf staccs/Qwen3-4B-Instruct-2507-Qwencoin --jinja",
   },
   {
@@ -67,7 +67,7 @@ const HERO_HF_MODELS = Object.freeze([
     ram: "128 GB RAM",
     quant: "Q4_K MTP",
     hfUrl: "https://huggingface.co/staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF",
-    localCmd: "uvx qwencoin run staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF",
+    localCmd: "uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF",
     rawLlamaCmd: "llama-server -hf staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF --jinja",
   },
 ]);
@@ -511,7 +511,7 @@ function resolveHfModelInfo(modelId, extraMeta) {
       label: shortModelLabel(raw),
       ram: "16 to 36 GB RAM",
       hfUrl: explicitUrl || `https://huggingface.co/${raw}`,
-      localCmd: explicitCmd || `uvx qwencoin run ${raw}`,
+      localCmd: explicitCmd || `uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run ${raw}`,
       rawLlamaCmd: explicitLlama || `llama-server -hf ${raw} --jinja`,
     };
   }

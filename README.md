@@ -24,7 +24,7 @@ Zero-fork, remote-first external plugin (`apiVersion: 1`) for stock **Buzz Deskt
 Whenever you want unlimited 0-sat inference on your own Apple Silicon, NVIDIA, or AMD hardware, click **Run Locally ($0 on HF)** anywhere in the plugin or run one command:
 
 ```bash
-uvx qwencoin run staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF
+uvx --from git+https://github.com/staccDOTsol/qwencoin qwencoin run staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF
 ```
 
 Or auto-size for your machine:
