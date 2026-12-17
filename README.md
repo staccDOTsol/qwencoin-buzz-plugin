@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # StaccBuzz `aichat.fyi` Plugin (`stacc.aichat`)
 
 Zero-fork, remote-first external plugin (`apiVersion: 1`) for stock **Buzz Desktop v1.0.11**. Works in 0 seconds out of the box against `https://aichat.fyi` over native `wss://aichat.fyi/v1/stream` WebSocket token streaming and HTTPS (`ctx.host.request`) with **zero local Python daemon**, **zero OS process execution permissions**, and built-in 1-click graduation to `$0` local Qwencoin models from [`huggingface.co/staccs`](https://huggingface.co/staccs).
